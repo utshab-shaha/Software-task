@@ -24,7 +24,7 @@ int main()
             break;
         }
     }
-
+//hello brother
     if(thik_ache)
         cout<<"they are anagram !!!! ";
     else

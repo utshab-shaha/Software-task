@@ -7,7 +7,7 @@ int main()
     cout<< "enter the first word :";
     cin>> a;
     cout<< "enter the second word :";
-    cin>>b;
+    cin>>b; //mam mark ta barai diyen
 
     int  count[26] = {0};
     for(char c:a )
